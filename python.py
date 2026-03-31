@@ -17,7 +17,7 @@ SUCCESS     = "#3FB950"
 WARNING     = "#D29922"
 DANGER      = "#F85149"
 TEXT        = "#E6EDF3"
-TEXT_MID    = "#8B949E"
+TEXT_MID    = "#8B949E" 
 TEXT_DIM    = "#484F58"
 WHITE       = "#FFFFFF"
 
@@ -45,6 +45,7 @@ def get_connection():
         return conn
     except Exception:
         return None
+
 
 
 # ─────────────────────────────────────────
@@ -221,7 +222,7 @@ class LoginWindow:
 
     def __init__(self):
         self.root = tk.Tk()
-        self.root.title("Hospital Management System — Login")
+        self.root.title("E-Health Record — Login")
         self.root.geometry("880x560")
         self.root.resizable(False, False)
         self.root.configure(bg=BG)
@@ -242,9 +243,9 @@ class LoginWindow:
 
         tk.Label(left, text="🏥", bg=ACCENT2,
                  font=("Segoe UI Emoji", 52)).pack(pady=(80, 10))
-        tk.Label(left, text="MedCare\nHospital", bg=ACCENT2, fg=WHITE,
+        tk.Label(left, text="E-Health\nRecord", bg=ACCENT2, fg=WHITE,
                  font=("Segoe UI", 28, "bold"), justify="center").pack()
-        tk.Label(left, text="Management System", bg=ACCENT2,
+        tk.Label(left, text="System", bg=ACCENT2,
                  fg="#cce8f4", font=FONT_SUB).pack(pady=(4, 30))
 
         # decorative dots
@@ -291,7 +292,7 @@ class LoginWindow:
         self.status.pack(pady=(12, 0))
 
         # Version
-        tk.Label(right, text="v2.0  ·  MedCare HMS", bg=BG, fg=TEXT_DIM,
+        tk.Label(right, text="v2.0  ·  E-Health Record", bg=BG, fg=TEXT_DIM,
                  font=FONT_SMALL).pack(side="bottom", pady=12)
 
         # Bind Enter key
@@ -352,7 +353,7 @@ class DashboardWindow:
     def __init__(self, user="admin"):
         self.user = user
         self.root = tk.Tk()
-        self.root.title("Hospital Management System")
+        self.root.title("E-Health Record")
         self.root.geometry("1100x680")
         self.root.configure(bg=BG)
         self._center()
@@ -373,7 +374,7 @@ class DashboardWindow:
         topbar.pack(fill="x", side="top")
         topbar.pack_propagate(False)
 
-        tk.Label(topbar, text="🏥  MedCare HMS", bg=PANEL, fg=TEXT,
+        tk.Label(topbar, text="🏥  E-Health Record", bg=PANEL, fg=TEXT,
                  font=("Segoe UI", 13, "bold")).pack(side="left", padx=20)
 
         # user info right side
@@ -409,7 +410,7 @@ class DashboardWindow:
 
         # bottom of sidebar
         tk.Frame(sidebar, bg=BORDER, height=1).pack(fill="x", side="bottom", pady=10)
-        tk.Label(sidebar, text="v2.0  MedCare", bg=PANEL, fg=TEXT_DIM,
+        tk.Label(sidebar, text="v2.0  E-Health Record", bg=PANEL, fg=TEXT_DIM,
                  font=("Segoe UI", 8)).pack(side="bottom", pady=(0, 6))
 
         # Content area
@@ -757,7 +758,7 @@ class DashboardWindow:
 
     # ─── DOCTORS PAGE ───
     def _show_doctors(self):
-        self._page_header("Doctors", "Manage hospital staff and specialists")
+        self._page_header("Doctors", "Manage E-Health Record staff and specialists")
 
         toolbar = tk.Frame(self.content, bg=BG)
         toolbar.pack(fill="x", padx=28, pady=(0, 12))

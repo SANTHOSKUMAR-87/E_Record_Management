@@ -1,6 +1,6 @@
-DROP DATABASE hospital_management;
-CREATE DATABASE hospital_management;
-USE hospital_management;
+DROP DATABASE e_health_record;
+CREATE DATABASE e_health_record;
+USE e_health_record;
 
 -- USERS TABLE (Admin, Doctor, Patient)
 CREATE TABLE users (
@@ -47,7 +47,7 @@ CREATE TABLE payments (
     payment_status ENUM('Paid','Pending'),
     FOREIGN KEY (appointment_id) REFERENCES appointments(appointment_id)
 );
-USE hospital_management;
+USE e_health_record;
 
 INSERT INTO users (name, email, password, role) VALUES
 ('Admin Kumar', 'admin@gmail.com', 'admin123', 'Admin'),
