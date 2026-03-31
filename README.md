@@ -57,17 +57,4 @@ From the project folder:
 python python.py
 ```
 
-## Sample Login
-
-Use any user seeded in `query.sql`, for example:
-
-- Email: `admin@gmail.com`
-- Password: `admin123`
-
-## Future Improvements
-
-- Password hashing and stronger authentication.
-- Role-based access controls per module.
-- Export reports (CSV/PDF).
-- Input validation and audit logs.
 
