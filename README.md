@@ -12,12 +12,12 @@ This README provides step-by-step instructions to install and configure MySQL OD
 2. Go to the **System DSN** tab and click **Add**.
 3. Select **MySQL ODBC 8.0 Unicode Driver** (or the version you installed) and click **Finish**.
 4. In the setup window, enter the following details:
-   - **Data Source Name**: `ECommerceDSN`
+   - **Data Source Name**: `hospitalDSN`
    - **TCP/IP Server**: `localhost` (or your MySQL server address)
    - **Port**: `3306` (default MySQL port)
    - **User**: `root` (or your MySQL username)
    - **Password**: (your MySQL password)
-   - **Database**: `ECommerceDB`
+   - **Database**: `hospital_managementDB`
 5. Click **Test** to verify the connection. You should see a "Connection successful" message.
 6. Click **OK** to save the data source.
 
